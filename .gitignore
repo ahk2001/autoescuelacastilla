@@ -1,0 +1,9 @@
+# Arquivos internos de pesquisa e briefing (não publicar)
+dados.txt
+dossie_autoescola.md
+
+# Vercel & sistema
+.vercel/
+.DS_Store
+Thumbs.db
+desktop.ini
