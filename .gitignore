@@ -1,6 +1,7 @@
-# Arquivos internos de pesquisa e briefing (não publicar)
+# Arquivos internos de pesquisa, briefing e vídeo de proposta (não publicar)
 dados.txt
 dossie_autoescola.md
+video/
 
 # Vercel & sistema
 .vercel/
